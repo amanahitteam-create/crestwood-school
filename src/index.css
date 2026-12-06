@@ -1,1 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --color-navy: #0b1f3a;
+  --color-navy-card: #23354d;
+  --color-navy-card-border: #3f4f63;
+  --color-deep-gold: #8a6a1f;
+  --color-primary-hover: #735617;
+  --color-soft-gold: #d8b96a;
+  --color-dark-gold: #614a16;
+  --color-ivory: #f8f7f4;
+  --color-card-white: #fdfcfb;
+  --color-ink: #1f2937;
+  --color-slate: #606770;
+  --color-mist: #c4c8cb;
+  --color-border: #dededd;
+  --color-tint-1: #e7eaf0;
+  --color-tint-2: #dde3ec;
+  --color-tint-3: #e9e1cc;
+  --color-error: #b42318;
+  --color-success: #1f7a4d;
+  --color-disabled: #f0efec;
+  --container-content: 75rem;
+  --radius-control: 0.625rem;
+  --radius-card: 1rem;
+  --radius-band: 1.25rem;
+  --shadow-focus: 0 0 0 3px rgb(11 31 58 / 12%);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    min-width: 20rem;
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-deep-gold);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .site-container {
+    width: min(100% - 2rem, 75rem);
+    margin-inline: auto;
+  }
+  .section-space {
+    padding-block: clamp(4rem, 7vw, 6rem);
+  }
+  .display-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--color-navy);
+  }
+  .eyebrow {
+    color: var(--color-dark-gold);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    line-height: 1rem;
+    text-transform: uppercase;
+  }
+  .card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-card-white);
+    overflow: hidden;
+  }
+  .field {
+    width: 100%;
+    min-height: 3rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-control);
+    background: white;
+    padding: 0.75rem 1rem;
+    color: var(--color-ink);
+  }
+  .field:focus {
+    border-color: var(--color-navy);
+    box-shadow: var(--shadow-focus);
+    outline: none;
+  }
+  .label {
+    display: grid;
+    gap: 0.5rem;
+    color: var(--color-slate);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.125rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  .site-container {
+    width: min(100% - 3rem, 75rem);
+  }
+}
