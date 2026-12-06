@@ -99,3 +99,51 @@ Do not rename, relocate, or delete existing files or directories without approva
 7. Report completed changes, validation results, and remaining issues.
 
 Keep the project simple, clean, responsive, and maintainable. Follow the existing architecture rather than introducing unnecessary architectural changes.
+
+## Code Comment Guidelines
+
+- Write clean, self-explanatory, and readable code.
+- Use meaningful variable, function, and component names instead of unnecessary comments.
+- Do not add file names or file paths as comments at the top of source files.
+- Do not add unnecessary file headers, decorative separators, or auto-generated comments.
+- Do not comment on obvious imports, JSX elements, Tailwind classes, or straightforward logic.
+- Add comments only when they explain non-obvious behavior, important decisions, or complex logic.
+- Keep necessary comments concise, meaningful, and professional.
+- Prefer short, single-line comments whenever sufficient.
+- Avoid redundant JSDoc comments for self-explanatory components and functions.
+
+## Git and Commit Guidelines
+
+- Follow the Conventional Commits standard.
+- Make small, atomic, and meaningful commits.
+- Treat each completed feature, section, or logical change as a potential commit.
+- Do not combine unrelated changes into a single commit.
+- Review the relevant Git diff before requesting approval.
+- Run appropriate validation checks before committing.
+- Stage only files related to the approved change.
+- Preserve existing user changes and unrelated uncommitted work.
+- Write concise, descriptive commit messages using the imperative mood.
+- Do not include unnecessary details or AI-generated attribution in commit messages.
+- After completing a logical change, report the implementation, affected files, validation results, and proposed commit message.
+- Always obtain explicit user approval before creating a Git commit.
+- Never commit automatically without approval.
+- Never push, force-push, amend commits, rewrite Git history, or discard existing changes without explicit permission.
+
+### Commit Message Format
+
+`type(scope): short description`
+
+Supported commit types:
+
+- `feat`: New feature or UI section.
+- `fix`: Bug fix.
+- `refactor`: Code restructuring without changing behavior.
+- `style`: Code formatting or whitespace changes without affecting behavior.
+- `docs`: Documentation changes.
+- `chore`: Project maintenance and configuration updates.
+- `perf`: Performance improvements.
+- `test`: Adding or updating tests.
+- `build`: Build tooling or dependency-related changes.
+- `ci`: Continuous integration changes.
+
+Use meaningful scopes such as `home`, `navbar`, `footer`, `routing`, `layout`, or `admission`.
